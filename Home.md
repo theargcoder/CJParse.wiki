@@ -21,4 +21,4 @@ CJParse stands out with its minimal dependencies, relying only on the C++ Standa
     - Advanced error handling with pinpoint tracing.
     - Live memory mapping for dynamic JSON updates.
 
-Next page (Getting Started) -> 
+ [Next Page (Getting Started)](https://github.com/theargcoder/CJParse/wiki/Getting-Started) 
