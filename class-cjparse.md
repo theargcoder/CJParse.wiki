@@ -68,7 +68,7 @@ public:
     template <class T> bool check_if_type_inside_object (std::string &name_of_object_container,
                                       std::string &name_to_check_if_type);
 ```
----### ## # 
+
   ### `private`
 ```cpp
 private:
